@@ -1,4 +1,4 @@
-# AirLock — Enterprise Identity & Access Management (IAM) Platform
+# AirLock — Identity & Access Management (IAM) Prototype
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 <p align="center">
   <strong>Control who gets in, what they access, and when.</strong><br>
-  A modern, zero-trust Identity Governance & Access Management (IAM) suite with automated SaaS provisioning, real-time RBAC/ABAC policy simulation, Just-In-Time (JIT) ephemeral session grants, and immutable compliance audit trails.
+  A portfolio IAM prototype exploring SaaS provisioning workflows, RBAC/ABAC policy simulation, Just-In-Time (JIT) session grants, and tamper-evident audit logging.
 </p>
 
 [Explore Features](#-key-features) • [System Architecture](#-system-architecture) • [Getting Started](#-getting-started) • [IAM Policy Simulator](#-iam-policy-simulator) • [Creator Profile](#-creator--maintainer)
@@ -27,6 +27,8 @@
 
 ## 🌟 Executive Overview
 
+AirLock is a development prototype with an interactive sandbox, optional authentication and server-side API components. Its connector workflows and compliance-readiness views are demonstrations, not independently verified live integrations or compliance certifications.
+
 Modern engineering organizations operate across dozens of disparate tools: GitHub organizations, AWS accounts, Slack workspaces, Google Workspace domains, and monitoring clusters. In traditional teams, provisioning and offboarding are manual, error-prone, and slow.
 
 **AirLock** eliminates access sprawl by centralizing identity management, policy enforcement, and auditability into a single pane of glass:
@@ -34,7 +36,7 @@ Modern engineering organizations operate across dozens of disparate tools: GitHu
 - **Multi-Tool SaaS Connectors**: One-click provisioning for GitHub, Slack, AWS IAM Identity Center, Google Workspace, Datadog, Jira, and Figma.
 - **Zero-Trust Policy Engine & Simulator**: Test and verify complex permissions (`ALLOW` / `DENY`) across users, resources, and actions before deploying.
 - **Just-In-Time (JIT) Ephemeral Grants**: Issue self-expiring, time-limited break-glass access (1h, 4h, 24h, 7d) to minimize attack surfaces.
-- **Forensic Audit Activity Log**: Immutable event logs with real-time severity scoring and one-click RFC-compliant CSV export for SOC 2 and ISO 27001 readiness.
+- **Forensic Audit Activity Log**: Audit event logs with real-time severity scoring and one-click RFC-compliant CSV export for SOC 2 and ISO 27001 readiness.
 - **Frictionless Sandbox Mode**: Zero setup barriers—explore the full interactive dashboard immediately via persistent client-side state without external API dependencies.
 
 ---
@@ -113,12 +115,12 @@ flowchart TB
 - Pre-configured connectors for **GitHub**, **Slack**, **AWS IAM Identity Center**, **Google Workspace**, **Datadog**, **Jira**, **Figma**, and **Notion**.
 - Live directory sync triggers, member allocation metrics, and permission scope cards.
 
-### 5. 📜 Immutable Forensic Audit Log
+### 5. 📜 Forensic Audit Log
 - Centralized event tracking for member invites, role transitions, connector status shifts, policy evaluations, and JIT sessions.
 - Categorized severity tiers: `critical`, `warning`, `success`, and `info`.
 - **RFC-Compliant CSV Export**: Instant one-click export of the entire audit trail with timestamps, actors, targets, and originating IP addresses.
 
-### 6. 🛡️ Continuous SOC 2 Type II, ISO 27001, HIPAA & GDPR Auditor
+### 6. 🛡️ Compliance Readiness Demonstration (SOC 2, ISO 27001, HIPAA & GDPR)
 - Automated compliance readiness scoring evaluated across active identities, MFA rates, and JIT sessions.
 - Control matrix validation covering **CC6.1**, **CC6.2**, **CC6.3**, **CC6.6** (MFA), and **CC6.8** (Audit Logs).
 - **1-Click Automated Remediations**: Enforce hardware/TOTP MFA organization-wide, purge expired JIT grants, and generate auditor attestation packages in JSON format.
@@ -163,7 +165,7 @@ flowchart TB
 
 ## 🌐 Enterprise SCIM 2.0 & REST API
 
-AirLock provides a production-grade API surface for automation and identity federation:
+AirLock includes an API surface for automation and identity federation:
 
 ### SCIM 2.0 Protocol (RFC 7643 & RFC 7644)
 - `GET /api/scim/v2/ServiceProviderConfig`: RFC 7643 discovery endpoint.
