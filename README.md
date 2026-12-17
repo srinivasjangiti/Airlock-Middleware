@@ -1,27 +1,17 @@
-# AirLock — Identity & Access Management (IAM) Prototype
+# AirLock | Identity and access management prototype
 
-<div align="center">
+A full-stack IAM sandbox exploring how organizations can model access policies, user provisioning, temporary privileges and audit events before integrating with real enterprise services.
 
-![AirLock Banner](https://img.shields.io/badge/AirLock-Enterprise%20IAM%20v2.0-2563EB?style=for-the-badge&logo=shield&logoColor=white)
-<br />
-<br />
+[Project demo](https://airlock-ecru.vercel.app) · [Application source](src/) · [Prisma schema](prisma/) · [Tests](tests/)
 
-[![Next.js](https://img.shields.io/badge/Next.js-16.1-black?style=flat-square&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.2-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4_OKLCH-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Radix UI](https://img.shields.io/badge/Radix_UI-Primitives-161618?style=flat-square&logo=radix-ui)](https://www.radix-ui.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Maintenance](https://img.shields.io/badge/Maintained%20by-Srinivas%20Jangiti-2563EB?style=flat-square)](https://github.com/srinivasjangiti)
+## Project highlights
 
-<p align="center">
-  <strong>Control who gets in, what they access, and when.</strong><br>
-  A portfolio IAM prototype exploring SaaS provisioning workflows, RBAC/ABAC policy simulation, Just-In-Time (JIT) session grants, and tamper-evident audit logging.
-</p>
+- **Policy engineering:** RBAC/ABAC decision simulation and time-limited (JIT) access workflows.
+- **Data systems:** Next.js, TypeScript, Prisma, directory data, audit events and access analytics.
+- **Integration design:** SCIM and REST API demonstrations, connector catalog and webhook workflows.
+- **Verification:** Vitest tests cover documented policy and access scenarios.
 
-[Explore Features](#-key-features) • [System Architecture](#-system-architecture) • [Getting Started](#-getting-started) • [IAM Policy Simulator](#-iam-policy-simulator) • [Creator Profile](#-creator--maintainer)
-
-</div>
+> **Scope:** Portfolio prototype; connector behavior and compliance-readiness screens are simulations, not certified compliance, audited security or validated enterprise integrations.
 
 ---
 
@@ -107,7 +97,7 @@ flowchart TB
 - Real-time countdown tracking, manual emergency revocation, and automated compliance logging.
 
 ### 3. 🎯 Interactive IAM Policy Simulator
-- An enterprise-grade evaluation sandbox to test permission policies before assigning them in production.
+- An interactive evaluation sandbox to test permission policies before assigning them in production.
 - Select any team member, target service, and action string (e.g. `aws:execute-production-migration`, `github:force-push`).
 - Visual zero-trust verification stages showing account verification, JIT bypass check, RBAC tool whitelisting, and hardware MFA enforcement.
 
@@ -197,8 +187,8 @@ AirLock includes an API surface for automation and identity federation:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/srinivasjangiti/airlock.git
-   cd airlock
+   git clone https://github.com/srinivasjangiti/Airlock-Middleware.git
+   cd Airlock-Middleware
    ```
 
 2. **Install dependencies:**
@@ -258,7 +248,6 @@ npm run build
 <br />
 
 📬 **Email**: [srinivasajan.work@gmail.com](mailto:srinivasajan.work@gmail.com)  
-📱 **Mobile**: [+91 8767505121](tel:+918767505121)
 
 </div>
 
